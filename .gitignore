@@ -1,0 +1,29 @@
+# 原始数据集与切片（可用转换脚本从公开数据集重建）
+**/ChatMed_Consult-v0.3.json
+**/dataset.json
+**/train.json
+**/val.json
+**/test.json
+/train_10000条.json
+/val_1000条.json
+dataset_info.json
+
+# 训练运行日志
+*.jsonl
+
+# 平台截图
+平台测试截图/
+
+# 报告文档
+*.docx
+
+# Python 环境与缓存
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# 系统文件
+.DS_Store
+Thumbs.db

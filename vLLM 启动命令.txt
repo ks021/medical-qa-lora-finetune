@@ -1,0 +1,14 @@
+# vLLM环境启动命令（因flashinfer编译兼容性问题未实际使用，改用Flask部署）
+mamba activate vllm
+
+vllm server saves/qwen2_5_7b_chatmed/merged \
+  --served-model-name medical-qa \
+  --port 20003
+
+# 验证命令
+curl http://localhost:20003/v1/models
+
+# 问题说明
+# vLLM 0.31.0与服务器CUDA 13.2/nvcc版本不兼容
+# flashinfer编译报错：nvcc fatal: Unknown option '--compress-mode=size'
+# 因此改用Flask + transformers直接加载合并后模型部署
